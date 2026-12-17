@@ -40,6 +40,8 @@ Her er et _eksempel_ på hvordan oppgaven kan løses. Du står selvsagt fritt ti
 
 ## Tilgjenglige Scripts
 
+Prosjektet krever Node.js 20.19 eller nyere i versjon 20, eller versjon 22.12 eller nyere.
+
 I denne prosjektmappen, kan du kjøre:
 
 ### `npm install`
@@ -48,14 +50,17 @@ Installerer alle nødvendige pakker og avhengigheter
 ### `npm start`
 
 Kjører appen i utviklingsmodus.\
-Du kan åpne [http://localhost:3000](http://localhost:3000) for å se appen i nettlesern din.
+Du kan åpne [http://localhost:5173](http://localhost:5173) for å se appen i nettlesern din.
 
-Appen vil da lastes inn på nytt hver gang du gjør endringer.\
-Du vil også se lint feil i konsollen.
+Appen vil da lastes inn på nytt hver gang du gjør endringer.
 
 ### `npm run build`
 
-Bygger appen i mappen: `build`
+Bygger appen i mappen: `dist`
+
+### `npm run serve`
+
+Viser produksjonsbygget lokalt etter at du har kjørt `npm run build`.
 
 ## Lær mer
 
